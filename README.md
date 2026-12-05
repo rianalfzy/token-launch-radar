@@ -1,5 +1,9 @@
 # Token Launch Radar
 
+[![make.fun token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/rianalfzy/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/rianalfzy/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
+
 A static, offline dashboard that ranks pre-token DeFi protocols by implied
 launch value and gives each one a concrete farm plan.
 
